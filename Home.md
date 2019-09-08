@@ -1,7 +1,7 @@
-### Lily's Tech Journal
+# Lily's Tech Journal
 
-Courses:
+### Courses:
 
-SEC-335
-NET-330
+* SEC-335
+* NET-330
 
