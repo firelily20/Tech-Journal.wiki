@@ -2,6 +2,6 @@
 
 ### Courses:
 
-* SEC-335
+* [SEC-335](https://github.com/firelily20/Tech-Journal/Wiki/SEC-335)
 * NET-330
 
